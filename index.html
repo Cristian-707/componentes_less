@@ -1,0 +1,142 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>componentes less</title>
+  <script type="module" src="/src/main.js"></script>
+</head>
+<body>
+
+  <header class="navbar">
+    <div class="navbar__inner">
+      <a href="#" class="navbar__brand">Cristian<span>Studio</span></a>
+      <ul class="navbar__links">
+        <li><a href="#hero">Inicio</a></li>
+        <li><a href="#servicios">Servicios</a></li>
+        <li><a href="#nosotros">Nosotros</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+      <a href="#contacto" class="navbar__cta">Contáctanos</a>
+    </div>
+  </header>
+
+  <section class="hero" id="hero">
+    <div class="hero__inner">
+      <div class="hero__content">
+        <span class="hero__eyebrow">Bienvenido</span>
+        <h1 class="hero__title">Puedo Contruir experiencias digitales que destacan</h1>
+        <p class="hero__text">
+          Diseñao y desarrollo sitios web modernos con Vite y LESS,
+          enfocados en rendimiento, mantenibilidad y buena experiencia de usuario.
+        </p>
+        <div class="hero__actions">
+          <a href="#servicios" class="hero__btn-primary">Ver servicios</a>
+          <a href="#nosotros" class="hero__btn-secondary">Conócenos</a>
+        </div>
+      </div>
+      <div class="hero__media">
+        <img src="https://picsum.photos/seed/hero/640/480" alt="Ilustración principal" />
+      </div>
+    </div>
+  </section>
+
+  <section class="cards" id="servicios">
+    <div class="cards__inner">
+      <div class="cards__header">
+        <h2 class="section-title">Nuestros servicios</h2>
+        <p class="section-subtitle">Todo lo que necesitas para llevar tu proyecto al siguiente nivel.</p>
+      </div>
+
+      <div class="cards__grid">
+        <article class="card">
+          <div class="card__icon"></div>
+          <h3 class="card__title">Diseño UI/UX</h3>
+          <p class="card__text">Interfaces claras y atractivas centradas en la experiencia del usuario.</p>
+          <a href="#" class="card__link">Saber más →</a>
+        </article>
+
+        <article class="card">
+          <div class="card__icon"></div>
+          <h3 class="card__title">Desarrollo Web</h3>
+          <p class="card__text">Sitios rápidos y escalables construidos con Vite, LESS y buenas prácticas.</p>
+          <a href="#" class="card__link">Saber más →</a>
+        </article>
+
+        <article class="card">
+          <div class="card__icon"></div>
+          <h3 class="card__title">Optimización</h3>
+          <p class="card__text">Mejoramos rendimiento, SEO y accesibilidad de tu proyecto existente.</p>
+          <a href="#" class="card__link">Saber más →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="half-panel half-panel--inverted" id="nosotros">
+    <div class="half-panel__inner">
+      <div class="half-panel__media">
+        <img src="https://picsum.photos/seed/team/640/480" alt="Equipo de trabajo" />
+      </div>
+      <div class="half-panel__content">
+        <span class="half-panel__eyebrow">Sobre nosotros</span>
+        <h2 class="half-panel__title">Un equipo de desarrolladores enfocados en resultados</h2>
+        <p class="half-panel__text">
+          Combinamos diseño y tecnología para entregar productos digitales
+          sólidos, mantenibles y adaptados a las necesidades de cada cliente.
+        </p>
+        <ul class="half-panel__list">
+          <li>Código limpio y organizado</li>
+          <li>Arquitectura MPA escalable</li>
+          <li>Estilos modulares con LESS</li>
+        </ul>
+        <a href="#contacto" class="half-panel__cta">Trabajemos juntos</a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="contacto">
+    <div class="footer__inner">
+      <div class="footer__brand">
+        <h3>CristianStudio</h3>
+        <p>Diseño y desarrollo web enfocado en experiencias digitales de calidad.</p>
+      </div>
+
+      <div class="footer__col">
+        <h4>Navegación</h4>
+        <ul>
+          <li><a href="#hero">Inicio</a></li>
+          <li><a href="#servicios">Servicios</a></li>
+          <li><a href="#nosotros">Nosotros</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Legal</h4>
+        <ul>
+          <li><a href="#">Términos</a></li>
+          <li><a href="#">Privacidad</a></li>
+        </ul>
+      </div>
+
+      <div class="footer__col">
+        <h4>Contacto</h4>
+        <ul>
+          <li><a href="mail:cfub1999@gmail.com">hola@cristianstudio.com</a></li>
+          <li><a href="tel:+50400000000">+504 0000-0000</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer__bottom">
+      <span>© 2026 CristianStudio. Todos los derechos reservados.</span>
+      <div class="footer__social">
+        <a href="#">Facebook</a>
+        <a href="#">Instagram</a>
+        <a href="#">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>

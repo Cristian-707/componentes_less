@@ -1,0 +1,56 @@
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: @color-white;
+  box-shadow: 0 1px 0 @color-gray-300;
+
+  &__inner {
+    .container();
+    .flex(row, space-between, center);
+    height: 72px;
+  }
+
+  &__brand {
+    font-size: @fs-lg;
+    font-weight: 800;
+    color: @color-primary;
+    text-decoration: none;
+
+    span {
+      color: @color-dark;
+    }
+  }
+
+  &__links {
+    .flex(row, flex-start, center, @space-md);
+    list-style: none;
+
+    a {
+      font-weight: 500;
+      text-decoration: none;
+      color: @color-gray-900;
+      transition: @transition-base;
+
+      &:hover {
+        color: @color-primary;
+      }
+    }
+  }
+
+  &__cta {
+    .btn-base();
+    background: @color-primary;
+    color: @color-white;
+
+    &:hover {
+      background: @color-primary-dark;
+    }
+  }
+
+  .breakpoint-mobile({
+    &__links {
+      display: none;
+    }
+  });
+}
